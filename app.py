@@ -3,7 +3,7 @@ import io
 import streamlit as st
 from PyPDF2 import PdfReader
 
-st.set_page_config(page_title="AI Resume Analyzer", page_icon="🤖", layout="wide")
+st.set_page_config(page_title="AI Resume Analyzer", page_icon="", layout="wide")
 
 SKILLS = {
     "Python", "Java", "C", "C++", "JavaScript", "TypeScript", "HTML", "CSS",
@@ -88,9 +88,9 @@ if uploaded:
         st.error(f"Could not read the PDF: {e}")
 
 jd = st.text_area(
-    "Paste the Job Description",
+    "job",
     height=260,
-    placeholder="Paste the complete job description here..."
+    placeholder="job description"
 )
 
 if st.button("Analyze Resume", type="primary", use_container_width=True):
